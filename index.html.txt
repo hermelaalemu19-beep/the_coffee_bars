@@ -1,0 +1,1546 @@
+[6/10/2026 4:33 PM] -]<- >_|[ No: <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Coffee Bar — Ethiopian Coffee Subscription</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Noto+Serif+Ethiopic:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --coffee-dark: #2C1810;
+            --coffee-medium: #5D3A1A;
+            --coffee-light: #8B5E3C;
+            --earth-clay: #C67B5C;
+            --cream: #F5E6D3;
+            --gold: #D4A017;
+            --green-ethiopia: #1B5E20;
+            --terracotta: #E07A5F;
+            --warm-white: #FFFBF5;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--warm-white);
+            color: var(--coffee-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 251, 245, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            box-shadow: 0 2px 20px rgba(44, 24, 16, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: var(--coffee-dark);
+        }
+
+        .logo-icon {
+            width: 45px;
+            height: 45px;
+            background: var(--coffee-medium);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--cream);
+            font-size: 1.2rem;
+        }
+
+        .logo-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--coffee-dark);
+            font-weight: 500;
+            font-size: 0.95rem;
+            position: relative;
+            transition: color 0.3s;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            background: var(--coffee-medium);
+            color: var(--cream) !important;
+            padding: 0.6rem 1.5rem;
+            border-radius: 30px;
+            transition: all 0.3s !important;
+        }
+
+        .nav-cta:hover {
+            background: var(--coffee-dark);
+            transform: translateY(-2px);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--coffee-dark);
+            cursor: pointer;
+        }
+[6/10/2026 4:33 PM] -]<- >_|[ No: /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            background: linear-gradient(135deg, rgba(44, 24, 16, 0.85) 0%, rgba(93, 58, 26, 0.8) 50%, rgba(198, 123, 92, 0.75) 100%),
+                        url('https://kimi-web-img.moonshot.cn/img/media02.stockfood.com/4aa33437e55cf4bca47823b5da8074f68b1438be.jpg');
+            background-size: cover;
+            background-position: center;
+            overflow: hidden;
+        }
+
+        .hero-pattern {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0.1;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .hero-content {
+            text-align: center;
+            z-index: 2;
+            padding: 2rem;
+            max-width: 900px;
+        }
+
+        .ethiopian-script {
+            font-family: 'Noto Serif Ethiopic', serif;
+            font-size: 2rem;
+            color: var(--gold);
+            margin-bottom: 1rem;
+            opacity: 0;
+            animation: fadeInUp 1s ease forwards 0.3s;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 6vw, 5rem);
+            color: var(--cream);
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+            opacity: 0;
+            animation: fadeInUp 1s ease forwards 0.5s;
+        }
+
+        .hero-subtitle {
+            font-size: 1.25rem;
+            color: rgba(245, 230, 211, 0.9);
+            margin-bottom: 2.5rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            opacity: 0;
+            animation: fadeInUp 1s ease forwards 0.7s;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            opacity: 0;
+            animation: fadeInUp 1s ease forwards 0.9s;
+        }
+
+        .btn-primary {
+            background: var(--gold);
+            color: var(--coffee-dark);
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            border: 2px solid var(--gold);
+        }
+
+        .btn-primary:hover {
+            background: transparent;
+            color: var(--gold);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(212, 160, 23, 0.3);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--cream);
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            border: 2px solid rgba(245, 230, 211, 0.5);
+            transition: all 0.3s;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(245, 230, 211, 0.1);
+            border-color: var(--cream);
+            transform: translateY(-3px);
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%);
+            color: var(--cream);
+            opacity: 0;
+            animation: fadeInUp 1s ease forwards 1.2s, bounce 2s infinite 1.5s;
+        }
+
+        /* Ceremony Section */
+        .ceremony-section {
+            padding: 6rem 2rem;
+            background: var(--warm-white);
+        }
+[6/10/2026 4:33 PM] -]<- >_|[ No: .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-tag {
+            display: inline-block;
+            background: rgba(212, 160, 23, 0.15);
+            color: var(--coffee-medium);
+            padding: 0.4rem 1.2rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 1rem;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2rem, 4vw, 3rem);
+            color: var(--coffee-dark);
+            margin-bottom: 1rem;
+        }
+
+        .section-header p {
+            color: var(--coffee-light);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .ceremony-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .ceremony-card {
+            background: white;
+            border-radius: 20px;
+            padding: 2.5rem;
+            text-align: center;
+            box-shadow: 0 5px 30px rgba(44, 24, 16, 0.06);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .ceremony-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--gold), var(--terracotta));
+            transform: scaleX(0);
+            transition: transform 0.4s;
+        }
+
+        .ceremony-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(44, 24, 16, 0.12);
+        }
+
+        .ceremony-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .ceremony-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--cream), var(--warm-white));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-size: 2rem;
+            color: var(--coffee-medium);
+        }
+
+        .ceremony-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 0.75rem;
+            color: var(--coffee-dark);
+        }
+
+        .ceremony-card p {
+            color: var(--coffee-light);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        /* Gallery Section */
+        .gallery-section {
+            padding: 6rem 2rem;
+            background: linear-gradient(135deg, #FDF6E9 0%, var(--cream) 100%);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            aspect-ratio: 4/3;
+            cursor: pointer;
+            transition: all 0.4s;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-item.large {
+            grid-column: span 2;
+            grid-row: span 2;
+            aspect-ratio: auto;
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 2rem;
+            background: linear-gradient(transparent, rgba(44, 24, 16, 0.85));
+            color: var(--cream);
+            transform: translateY(20px);
+            opacity: 0;
+            transition: all 0.4s;
+        }
+[6/10/2026 4:33 PM] -]<- >_|[ No: .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        .gallery-overlay h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .gallery-overlay p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        /* Subscription Section */
+        .subscription-section {
+            padding: 6rem 2rem;
+            background: linear-gradient(135deg, #FDF6E9 0%, var(--cream) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .subscription-section::before {
+            content: '☕';
+            position: absolute;
+            font-size: 400px;
+            opacity: 0.03;
+            top: -100px;
+            right: -100px;
+        }
+
+        .subscription-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .subscription-visual {
+            position: relative;
+        }
+
+        .coffee-visual {
+            width: 100%;
+            height: 500px;
+            background: linear-gradient(135deg, var(--coffee-medium), var(--earth-clay));
+            border-radius: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 30px 60px rgba(44, 24, 16, 0.2);
+        }
+
+        .coffee-visual img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.9;
+        }
+
+        .coffee-cup-animation {
+            width: 200px;
+            height: 200px;
+            background: var(--cream);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .steam {
+            position: absolute;
+            top: 20%;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 10px;
+        }
+
+        .steam-line {
+            width: 8px;
+            height: 60px;
+            background: rgba(255,255,255,0.3);
+            border-radius: 10px;
+            animation: steam 2s ease-in-out infinite;
+        }
+
+        .steam-line:nth-child(2) { animation-delay: 0.3s; }
+        .steam-line:nth-child(3) { animation-delay: 0.6s; }
+
+        .subscription-form-wrapper {
+            padding: 2rem;
+        }
+
+        .subscription-form-wrapper h2 {
+            font-size: clamp(2rem, 3vw, 2.8rem);
+            margin-bottom: 1rem;
+            color: var(--coffee-dark);
+        }
+
+        .subscription-form-wrapper > p {
+            color: var(--coffee-light);
+            margin-bottom: 2rem;
+            font-size: 1.05rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: var(--coffee-dark);
+            font-size: 0.9rem;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 1rem 1.2rem;
+            border: 2px solid rgba(93, 58, 26, 0.15);
+            border-radius: 12px;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            background: white;
+            transition: all 0.3s;
+            color: var(--coffee-dark);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--gold);
+            box-shadow: 0 0 0 4px rgba(212, 160, 23, 0.1);
+        }
+
+        .plan-selector {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+[6/10/2026 4:33 PM] -]<- >_|[ No: .plan-option {
+            position: relative;
+            cursor: pointer;
+        }
+
+        .plan-option input {
+            position: absolute;
+            opacity: 0;
+        }
+
+        .plan-label {
+            display: block;
+            padding: 1.2rem 0.5rem;
+            border: 2px solid rgba(93, 58, 26, 0.15);
+            border-radius: 12px;
+            text-align: center;
+            transition: all 0.3s;
+            background: white;
+        }
+
+        .plan-option input:checked + .plan-label {
+            border-color: var(--gold);
+            background: rgba(212, 160, 23, 0.05);
+            box-shadow: 0 4px 15px rgba(212, 160, 23, 0.15);
+        }
+
+        .plan-label .plan-name {
+            display: block;
+            font-weight: 600;
+            color: var(--coffee-dark);
+            margin-bottom: 0.25rem;
+        }
+
+        .plan-label .plan-price {
+            display: block;
+            font-size: 0.85rem;
+            color: var(--coffee-light);
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 1.2rem;
+            background: var(--coffee-medium);
+            color: var(--cream);
+            border: none;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            font-family: 'Inter', sans-serif;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .submit-btn:hover {
+            background: var(--coffee-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(44, 24, 16, 0.3);
+        }
+
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 1.5rem;
+            font-size: 0.85rem;
+            color: var(--coffee-light);
+        }
+
+        .trust-badges i {
+            color: var(--green-ethiopia);
+            margin-right: 0.3rem;
+        }
+
+        /* Testimonials Section */
+        .testimonials-section {
+            padding: 6rem 2rem;
+            background: var(--coffee-dark);
+            color: var(--cream);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .testimonials-section .section-header h2,
+        .testimonials-section .section-header p {
+            color: var(--cream);
+        }
+
+        .testimonials-section .section-tag {
+            background: rgba(212, 160, 23, 0.2);
+            color: var(--gold);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .testimonial-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(245, 230, 211, 0.1);
+            border-radius: 20px;
+            padding: 2.5rem;
+            backdrop-filter: blur(10px);
+            transition: all 0.4s;
+        }
+
+        .testimonial-card:hover {
+            background: rgba(255, 255, 255, 0.08);
+            transform: translateY(-5px);
+        }
+
+        .testimonial-stars {
+            color: var(--gold);
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .testimonial-text {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            font-style: italic;
+            opacity: 0.95;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--earth-clay), var(--gold));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            color: white;
+            font-size: 1.2rem;
+        }
+[6/10/2026 4:33 PM] -]<- >_|[ No: .author-info h4 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            margin-bottom: 0.2rem;
+        }
+
+        .author-info span {
+            font-size: 0.85rem;
+            opacity: 0.7;
+        }
+
+        /* Ethiopian Heritage Section */
+        .heritage-section {
+            padding: 6rem 2rem;
+            background: var(--warm-white);
+        }
+
+        .heritage-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 3rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            align-items: center;
+        }
+
+        .heritage-image {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            height: 500px;
+        }
+
+        .heritage-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+
+        .heritage-content h2 {
+            font-size: clamp(2rem, 3vw, 2.8rem);
+            margin-bottom: 1.5rem;
+            color: var(--coffee-dark);
+        }
+
+        .heritage-content p {
+            color: var(--coffee-light);
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+
+        .heritage-list {
+            list-style: none;
+            margin-top: 2rem;
+        }
+
+        .heritage-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1.2rem;
+            padding: 1rem;
+            background: rgba(212, 160, 23, 0.05);
+            border-radius: 12px;
+            transition: all 0.3s;
+        }
+
+        .heritage-list li:hover {
+            background: rgba(212, 160, 23, 0.1);
+            transform: translateX(5px);
+        }
+
+        .heritage-list li i {
+            color: var(--gold);
+            font-size: 1.2rem;
+            margin-top: 0.2rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--coffee-dark);
+            color: var(--cream);
+            padding: 4rem 2rem 2rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-brand .logo-icon {
+            background: var(--gold);
+            color: var(--coffee-dark);
+        }
+
+        .footer-brand .logo-text {
+            color: var(--cream);
+        }
+
+        .footer-brand p {
+            margin-top: 1rem;
+            opacity: 0.7;
+            line-height: 1.7;
+        }
+
+        .footer-links h4 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            color: var(--gold);
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-links a {
+            color: rgba(245, 230, 211, 0.7);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: var(--gold);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(245, 230, 211, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--cream);
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .social-links a:hover {
+            background: var(--gold);
+            color: var(--coffee-dark);
+            transform: translateY(-3px);
+        }
+[6/10/2026 4:33 PM] -]<- >_|[ No: .footer-bottom {
+            max-width: 1200px;
+            margin: 3rem auto 0;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(245, 230, 211, 0.1);
+            text-align: center;
+            opacity: 0.6;
+            font-size: 0.9rem;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); }
+            40% { transform: translateX(-50%) translateY(-10px); }
+            60% { transform: translateX(-50%) translateY(-5px); }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        @keyframes steam {
+            0% { transform: translateY(0) scaleY(1); opacity: 0.6; }
+            50% { transform: translateY(-20px) scaleY(1.2); opacity: 0.3; }
+            100% { transform: translateY(-40px) scaleY(0.8); opacity: 0; }
+        }
+
+        /* Scroll animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .subscription-grid,
+            .heritage-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-item.large {
+                grid-column: span 1;
+                grid-row: span 1;
+            }
+
+            .plan-selector {
+                grid-template-columns: 1fr;
+            }
+
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .ceremony-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Toast notification */
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: var(--coffee-dark);
+            color: var(--cream);
+            padding: 1rem 2rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            transform: translateY(100px);
+            opacity: 0;
+            transition: all 0.4s ease;
+            z-index: 2000;
+        }
+
+        .toast.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        .toast i {
+            color: var(--gold);
+        }
+
+        /* Lightbox */
+        .lightbox {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(44, 24, 16, 0.95);
+            z-index: 3000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .lightbox.active {
+            display: flex;
+        }
+
+        .lightbox img {
+            max-width: 90%;
+            max-height: 90%;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 2rem;
+            right: 2rem;
+            color: var(--cream);
+[6/10/2026 4:33 PM] -]<- >_|[ No: font-size: 2rem;
+            cursor: pointer;
+            background: none;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-mug-hot"></i>
+                </div>
+                <span class="logo-text">The Coffee Bar</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#ceremony">The Ceremony</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#subscription">Subscribe</a></li>
+                <li><a href="#heritage">Heritage</a></li>
+                <li><a href="#testimonials">Stories</a></li>
+                <li><a href="#subscription" class="nav-cta">Start Your Journey</a></li>
+            </ul>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-pattern"></div>
+        <div class="hero-content">
+            <div class="ethiopian-script">ቡና</div>
+            <h1>Where Every Cup Tells a Story</h1>
+            <p class="hero-subtitle">
+                Experience the sacred Ethiopian coffee ceremony, delivered to your doorstep. 
+                Single-origin beans from the birthplace of coffee, roasted with tradition.
+            </p>
+            <div class="hero-buttons">
+                <a href="#subscription" class="btn-primary">
+                    <i class="fas fa-coffee"></i>
+                    Subscribe Now
+                </a>
+                <a href="#ceremony" class="btn-secondary">
+                    Discover the Ceremony
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down fa-2x"></i>
+        </div>
+    </section>
+
+    <!-- Ceremony Section -->
+    <section class="ceremony-section" id="ceremony">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">The Ethiopian Way</span>
+                <h2>The Sacred Coffee Ceremony</h2>
+                <p>In Ethiopia, coffee is not just a drink — it is a ritual of community, respect, and hospitality known as <em>Buna</em>.</p>
+            </div>
+            <div class="ceremony-grid">
+                <div class="ceremony-card reveal">
+                    <div class="ceremony-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Green Beans</h3>
+                    <p>We start with raw, unroasted green coffee beans — the traditional way. Washed and hand-selected from the highlands of Sidamo and Yirgacheffe.</p>
+                </div>
+                <div class="ceremony-card reveal">
+                    <div class="ceremony-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3>Roasting</h3>
+                    <p>The beans are roasted fresh in a flat pan over charcoal, filling the room with an intoxicating aroma. The host shares the scent with guests as a gesture of welcome.</p>
+                </div>
+                <div class="ceremony-card reveal">
+                    <div class="ceremony-icon">
+                        <i class="fas fa-mortar-pestle"></i>
+                    </div>
+                    <h3>Grinding</h3>
+                    <p>Using a traditional wooden mortar and pestle (mukecha and zenezena), the roasted beans are ground by hand to preserve their soul and essential oils.</p>
+                </div>
+                <div class="ceremony-card reveal">
+[6/10/2026 4:33 PM] -]<- >_|[ No: <div class="ceremony-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>Brewing in Jebena</h3>
+                    <p>The ground coffee is brewed in a clay pot called a <em>jebena</em>, served in small cups with grace and three rounds: Abol, Tona, and Baraka.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Community & Tradition</span>
+                <h2>Ethiopian Coffee Gatherings</h2>
+                <p>Real moments from coffee ceremonies across Ethiopia — where strangers become family over a shared cup.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item large reveal" onclick="openLightbox(this)">
+                    <img src="https://kimi-web-img.moonshot.cn/img/media02.stockfood.com/4aa33437e55cf4bca47823b5da8074f68b1438be.jpg" alt="Ethiopian women performing traditional coffee ceremony">
+                    <div class="gallery-overlay">
+                        <h3>The Jebena Ritual</h3>
+                        <p>Two women in traditional dress sharing the sacred art of brewing in a clay jebena</p>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" onclick="openLightbox(this)">
+                    <img src="https://kimi-web-img.moonshot.cn/img/saltlakemagazine.com/30abee83956736c5bcfc3247445e13ebd33a77c5.jpg" alt="Ethiopian woman pouring coffee from jebena">
+                    <div class="gallery-overlay">
+                        <h3>Pouring with Grace</h3>
+                        <p>Traditional serving from a black clay jebena into small cups</p>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" onclick="openLightbox(this)">
+                    <img src="https://kimi-web-img.moonshot.cn/img/c8.alamy.com/b3b70a373efcffa52922094ae97918e009475dd6.jpg" alt="Roasting coffee beans on traditional pan">
+                    <div class="gallery-overlay">
+                        <h3>Over the Fire</h3>
+                        <p>Green beans roasted on a flat pan over open charcoal — the heart of the aroma</p>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" onclick="openLightbox(this)">
+                    <img src="https://kimi-web-img.moonshot.cn/img/media01.stockfood.com/830fa64397c7cde48fb3f51f361fc3c5dd221697.jpg" alt="Ethiopian women serving coffee together">
+                    <div class="gallery-overlay">
+                        <h3>Sisterhood in Buna</h3>
+                        <p>Generations gather to share stories, laughter, and the warmth of fresh coffee</p>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" onclick="openLightbox(this)">
+                    <img src="https://kimi-web-img.moonshot.cn/img/mauchchunkcoffee.com/9a0200933f65965593223cdc8d0079f4db7c695f.jpg" alt="Roasting beans in traditional pot">
+                    <div class="gallery-overlay">
+                        <h3>The Transformation</h3>
+                        <p>Watching green beans turn to rich brown over glowing embers</p>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" onclick="openLightbox(this)">
+                    <img src="https://kimi-web-img.moonshot.cn/img/gilliescoffee.com/0227924c9057e26ac5c9a2b6326ad9c77d184f7c.jpg" alt="Ethiopian women toasting with coffee cups">
+                    <div class="gallery-overlay">
+                        <h3>To Friendship</h3>
+                        <p>Two friends in traditional habesha kemis raising cups in celebration</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+[6/10/2026 4:33 PM] -]<- >_|[ No: <!-- Subscription Section -->
+    <section class="subscription-section" id="subscription">
+        <div class="subscription-grid">
+            <div class="subscription-visual reveal">
+                <div class="coffee-visual">
+                    <img src="https://kimi-web-img.moonshot.cn/img/noc.coffee/0a6845acd068d82861b2b9ec5bb94c49ad5de94d.jpeg" alt="Ethiopian coffee ceremony setting">
+                    <div class="steam">
+                        <div class="steam-line"></div>
+                        <div class="steam-line"></div>
+                        <div class="steam-line"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="subscription-form-wrapper reveal">
+                <h2>Begin Your Coffee Journey</h2>
+                <p>Join thousands of coffee lovers receiving ethically sourced, freshly roasted Ethiopian coffee every month. Cancel anytime.</p>
+
+                <form id="subscriptionForm">
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="you@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Choose Your Plan</label>
+                        <div class="plan-selector">
+                            <label class="plan-option">
+                                <input type="radio" name="plan" value="explorer" checked>
+                                <span class="plan-label">
+                                    <span class="plan-name">Explorer</span>
+                                    <span class="plan-price">$19/mo</span>
+                                </span>
+                            </label>
+                            <label class="plan-option">
+                                <input type="radio" name="plan" value="ceremony">
+                                <span class="plan-label">
+                                    <span class="plan-name">Ceremony</span>
+                                    <span class="plan-price">$35/mo</span>
+                                </span>
+                            </label>
+                            <label class="plan-option">
+                                <input type="radio" name="plan" value="family">
+                                <span class="plan-label">
+                                    <span class="plan-name">Family</span>
+                                    <span class="plan-price">$55/mo</span>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="roast">Preferred Roast</label>
+                        <select id="roast" required>
+                            <option value="">Select your roast...</option>
+                            <option value="light">Light Roast (Sidamo) — Floral & Citrus</option>
+                            <option value="medium">Medium Roast (Yirgacheffe) — Balanced & Fruity</option>
+                            <option value="dark">Dark Roast (Harar) — Bold & Wine-like</option>
+                            <option value="mixed">Surprise Me Each Month</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane"></i>
+                        Start My Subscription
+                    </button>
+                </form>
+[6/10/2026 4:33 PM] -]<- >_|[ No: <div class="trust-badges">
+                    <span><i class="fas fa-lock"></i> Secure Checkout</span>
+                    <span><i class="fas fa-truck"></i> Free Shipping</span>
+                    <span><i class="fas fa-undo"></i> Cancel Anytime</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Community Voices</span>
+                <h2>Hear What The Coffee Bar Means to Our Family</h2>
+                <p>Real stories from our community of coffee enthusiasts around the world.</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"An absolute masterpiece! I've tried coffee from all over the world, but The Coffee Bar's Yirgacheffe roast is on another level. Knowing that every cup directly empowers local farming families makes it taste even better!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SJ</div>
+                        <div class="author-info">
+                            <h4>Sarah J.</h4>
+                            <span>United States 🇺🇸</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The Coffee Bar captures the beautiful soul and warmth of our traditional coffee ceremony perfectly. One sip brings you right back to your roots. It is more than coffee — it is home."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AA</div>
+                        <div class="author-info">
+                            <h4>Aster Aweke</h4>
+                            <span>Legendary Cultural Icon 🇪🇹</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">"As a coffee shop owner, I switched our house blend to The Coffee Bar's wholesale program. My customers immediately noticed the difference. The traceability and story behind each bean creates a connection you cannot fake."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MK</div>
+                        <div class="author-info">
+                            <h4>Marcus K.</h4>
+                            <span>Café Owner, London 🇬🇧</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+[6/10/2026 4:33 PM] -]<- >_|[ No: <!-- Heritage Section -->
+    <section class="heritage-section" id="heritage">
+        <div class="heritage-grid">
+            <div class="heritage-image reveal">
+                <img src="https://kimi-web-img.moonshot.cn/img/npr.brightspotcdn.com/9c665cd08424c62eb3a18fa63d282ba021c83d2d" alt="Traditional Ethiopian coffee roasting over charcoal">
+            </div>
+            <div class="heritage-content reveal">
+                <span class="section-tag">Our Heritage</span>
+                <h2>Rooted in the Birthplace of Coffee</h2>
+                <p>Legend tells of Kaldi, a 9th-century Ethiopian goatherd who discovered coffee when he noticed his goats dancing with energy after eating cherries from a particular tree. That tree grew in the ancient forests of Kaffa, Ethiopia — and from there, coffee began its journey to the world.</p>
+                <p>At The Coffee Bar, we honor this legacy by working directly with farming cooperatives in Sidamo, Yirgacheffe, and Harrar. We pay fair prices, invest in community schools, and ensure that the farmers who cultivate this gift are celebrated as the true artisans they are.</p>
+
+                <ul class="heritage-list">
+                    <li>
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <div>
+                            <strong>Direct Trade Relationships</strong>
+                            <p style="margin:0; font-size:0.9rem;">We visit our partner farms personally, building trust and transparency.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-seedling"></i>
+                        <div>
+                            <strong>Shade-Grown & Organic</strong>
+                            <p style="margin:0; font-size:0.9rem;">Grown under the forest canopy, preserving biodiversity and natural ecosystems.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-users"></i>
+                        <div>
+                            <strong>Women-Led Cooperatives</strong>
+                            <p style="margin:0; font-size:0.9rem;">Over 60% of our sourcing supports women-owned farming collectives.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-graduation-cap"></i>
+                        <div>
+                            <strong>Community Investment</strong>
+                            <p style="margin:0; font-size:0.9rem;">5% of every subscription funds education programs in coffee-growing regions.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-mug-hot"></i>
+                    </div>
+                    <span class="logo-text">The Coffee Bar</span>
+                </a>
+                <p>Bringing the sacred Ethiopian coffee ceremony to the world, one cup at a time. Sustainably sourced, traditionally roasted, lovingly delivered.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#ceremony">The Ceremony</a></li>
+[6/10/2026 4:33 PM] -]<- >_|[ No: <li><a href="#subscription">Subscriptions</a></li>
+                    <li><a href="#heritage">Our Story</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#">Wholesale</a></li>
+                    <li><a href="#">Brewing Guides</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Contact</h4>
+                <ul>
+                    <li><i class="fas fa-envelope" style="margin-right:0.5rem; color:var(--gold)"></i> hello@thecoffeebar.com</li>
+                    <li><i class="fas fa-phone" style="margin-right:0.5rem; color:var(--gold)"></i> +251 911 234 567</li>
+                    <li><i class="fas fa-map-marker-alt" style="margin-right:0.5rem; color:var(--gold)"></i> Bole, Addis Ababa, Ethiopia</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p> 2026 The Coffee Bar. Made with ❤️ and lots of coffee. ቡና ለሁሉም — Coffee for All.</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+        <button class="lightbox-close" onclick="closeLightbox()">
+            <i class="fas fa-times"></i>
+        </button>
+        <img src="" alt="Gallery image" id="lightboxImg">
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">Welcome to The Coffee Bar family!</span>
+    </div>
+
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.style.boxShadow = '0 2px 30px rgba(44, 24, 16, 0.15)';
+                navbar.style.padding = '0.7rem 0';
+            } else {
+                navbar.style.boxShadow = '0 2px 20px rgba(44, 24, 16, 0.08)';
+                navbar.style.padding = '1rem 0';
+            }
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Scroll reveal animation
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // Lightbox
+        function openLightbox(element) {
+            const img = element.querySelector('img');
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightboxImg');
+            lightboxImg.src = img.src;
+            lightboxImg.alt = img.alt;
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            lightbox.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+[6/10/2026 4:33 PM] -]<- >_|[ No: // Close lightbox on Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeLightbox();
+        });
+
+        // Form submission
+        document.getElementById('subscriptionForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const name = document.getElementById('fullName').value;
+            const plan = document.querySelector('input[name="plan"]:checked').value;
+            const roast = document.getElementById('roast').value;
+
+            let planName = plan === 'explorer' ? 'Explorer' : plan === 'ceremony' ? 'Ceremony' : 'Family';
+            let roastName = roast === 'mixed' ? 'a surprise selection' : document.querySelector(#roast option[value="${roast}"]).text.split('—')[0].trim();
+
+            showToast(Welcome, ${name}! Your ${planName} plan with ${roastName} is confirmed.);
+            this.reset();
+        });
+
+        // Toast function
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            const toastMessage = document.getElementById('toastMessage');
+            toastMessage.textContent = message;
+            toast.classList.add('show');
+
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 4000);
+        }
+
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+            navLinks.style.position = 'absolute';
+            navLinks.style.top = '100%';
+            navLinks.style.left = '0';
+            navLinks.style.right = '0';
+            navLinks.style.flexDirection = 'column';
+            navLinks.style.background = 'rgba(255, 251, 245, 0.98)';
+            navLinks.style.padding = '2rem';
+            navLinks.style.boxShadow = '0 10px 30px rgba(44, 24, 16, 0.1)';
+        }
+
+        // Plan selection visual feedback
+        document.querySelectorAll('input[name="plan"]').forEach(radio => {
+            radio.addEventListener('change', function() {
+                const plan = this.value;
+                let message = '';
+                if (plan === 'explorer') message = 'Perfect for discovering new origins!';
+                if (plan === 'ceremony') message = 'The full traditional experience awaits!';
+                if (plan === 'family') message = 'Share the ceremony with loved ones!';
+                showToast(message);
+            });
+        });
+    </script>
+</body>
+</html>
